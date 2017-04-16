@@ -69,8 +69,10 @@ Here's an example of using sisadd and sismember to tackle this:
 
 2.3.1 :002 > $redis.sadd("duplicate_content", "1234")
 true
+
 2.3.1 :003 > $redis.sismember("duplicate_content", "1234")
 true
+
 2.3.1 :004 > $redis.sismember("duplicate_content", "12345")
 false
 
